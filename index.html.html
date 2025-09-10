@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>B2B Fitnesstrainer-Lizenzen – Recruiting & Ausbildung</title>
+  <meta name="description" content="Recruiting-as-a-Service: Wir übernehmen Recruiting & Ausbildung für Fitnessketten, Verbände und Schulen.">
+  <style>
+    :root{
+      --bg:#0b0d12;
+      --card:#11141b;
+      --muted:#c7c9d1;
+      --text:#f3f5fb;
+      --brand:#4da3ff;
+      --ok:#15c27a;
+      --warn:#ff5555;
+      --accent:#8ab6ff;
+      --shadow: 0 10px 30px rgba(0,0,0,.25);
+      --radius: 16px;
+    }
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth}
+    body{
+      margin:0; font-family: system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol";
+      background: radial-gradient(1200px 600px at 70% -20%, rgba(77,163,255,.2), transparent 60%), var(--bg);
+      color:var(--text);
+      line-height:1.55;
+    }
+    a{color:var(--brand);}
+    .container{max-width:1100px;margin:0 auto;padding:24px}
+    .nav{
+      position:sticky; top:0; z-index:30; backdrop-filter:saturate(1.4) blur(10px);
+      background:rgba(11,13,18,.6); border-bottom:1px solid rgba(255,255,255,.06)
+    }
+    .nav-inner{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:14px 24px}
+    .logo{font-weight:800;letter-spacing:.3px}
+    .nav a{color:var(--muted);text-decoration:none;margin:0 10px;font-weight:600}
+    .btn{display:inline-block;background:linear-gradient(135deg,var(--brand),#2b7be8); color:#fff;
+      padding:12px 18px;border-radius:999px;text-decoration:none;font-weight:700; box-shadow:var(--shadow);border:0}
+    .btn.secondary{background:#1b2230;color:var(--text);border:1px solid rgba(255,255,255,.1)}
+    .section{padding:64px 24px}
+    .hero{
+      padding:96px 24px 72px;
+      background: radial-gradient(800px 500px at 20% 10%, rgba(21,194,122,.15), transparent 60%);
+    }
+    .hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:32px;align-items:center}
+    h1{font-size: clamp(32px, 5vw, 52px);line-height:1.1;margin:0 0 12px}
+    .lead{font-size: clamp(16px, 2.4vw, 20px); color:var(--muted); margin-bottom:24px}
+    .card{background:var(--card);border:1px solid rgba(255,255,255,.08); border-radius:var(--radius); padding:20px; box-shadow:var(--shadow)}
+    .pill{display:inline-block;padding:6px 12px;border-radius:999px;background:rgba(77,163,255,.12); color:var(--accent); font-weight:700;letter-spacing:.3px;margin-bottom:12px}
+    h2{font-size: clamp(24px, 3.5vw, 34px); margin:0 0 12px}
+    .kpi{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:18px}
+    .kpi .item{background:#0c1118;border:1px solid rgba(255,255,255,.06);border-radius:12px;padding:14px}
+    .grid-2{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+    .list{display:grid;gap:10px;margin:8px 0}
+    .list .row{display:flex;gap:12px;align-items:flex-start}
+    .dot{width:22px;height:22px;flex:0 0 22px;border-radius:6px;display:grid;place-items:center;font-size:13px}
+    .dot.ok{background:rgba(21,194,122,.18);border:1px solid rgba(21,194,122,.6)}
+    .dot.bad{background:rgba(255,85,85,.18);border:1px solid rgba(255,85,85,.6)}
+    .packages{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:12px}
+    .pkg{padding:18px;border-radius:14px;background:#0c1118;border:1px solid rgba(255,255,255,.08)}
+    .pkg h3{margin:0 0 6px}
+    .badge{display:inline-block;font-size:12px;color:#fff;background:#2b7be8;border-radius:999px;padding:4px 10px;margin-left:8px}
+    table{width:100%;border-collapse:collapse;margin-top:8px}
+    th,td{border:1px solid rgba(255,255,255,.1);padding:10px;text-align:left}
+    th{background:#121826}
+    .cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:16px}
+    .case{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+    .case .before{border-left:4px solid var(--warn)}
+    .case .after{border-left:4px solid var(--ok)}
+    .footer{padding:28px;color:var(--muted);border-top:1px solid rgba(255,255,255,.06);text-align:center}
+    form{display:grid;gap:10px;margin-top:12px}
+    input,button,textarea{
+      padding:12px 14px;border-radius:10px;border:1px solid rgba(255,255,255,.12); background:#0c1118;color:var(--text)
+    }
+    button{cursor:pointer;background:linear-gradient(135deg,var(--brand),#2b7be8);border:0;font-weight:800}
+    @media (max-width:900px){
+      .hero-grid, .grid-2, .packages, .case{grid-template-columns:1fr}
+    }
+  </style>
+</head>
+<body>
+
+  <!-- NAV -->
+  <header class="nav">
+    <div class="nav-inner container">
+      <div class="logo">Akademie • B2B</div>
+      <nav>
+        <a href="#problem">Problem</a>
+        <a href="#loesung">Lösung</a>
+        <a href="#pakete">Pakete</a>
+        <a href="#case">Case Study</a>
+        <a href="#kontakt" class="btn">Pilotprojekt starten</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="container hero-grid">
+      <div>
+        <div class="pill">Recruiting-as-a-Service</div>
+        <h1>Mehr qualifizierte Trainer – weniger Recruitingkosten</h1>
+        <p class="lead">Wir übernehmen <b>Recruiting & Ausbildung</b> für Ihre nächste Trainer-Generation. Digital, skalierbar & zertifiziert.</p>
+        <div class="cta">
+          <a href="#kontakt" class="btn">Jetzt Pilotprojekt starten</a>
+          <a href="#pakete" class="btn secondary">Pakete ansehen</a>
+        </div>
+        <div class="kpi">
+          <div class="item"><b>50 %</b><br><span class="muted">Kostenersparnis ggü. externem Recruiting*</span></div>
+          <div class="item"><b>6 Wochen</b><br><span class="muted">Ø Time-to-Productivity*</span></div>
+          <div class="item"><b>500+</b><br><span class="muted">zertifizierte Trainer (Beispiel)</span></div>
+        </div>
+      </div>
+      <div class="card">
+        <h2 style="margin-top:0;">Schnellanfrage</h2>
+        <p class="lead" style="font-size:16px;">Unverbindlich anfragen – wir melden uns innerhalb von 24h.</p>
+        <form onsubmit="return fakeSubmit(event)">
+          <input required placeholder="Name / Unternehmen">
+          <input type="email" required placeholder="E-Mail">
+          <input placeholder="Telefon (optional)">
+          <textarea rows="4" placeholder="Kurz Ihr Bedarf (z. B. 50 Lizenzen, Pilotregion)"></textarea>
+          <button type="submit">Gespräch anfragen</button>
+          <small style="color:var(--muted)">* Beispielwerte – genaue KPIs im Gespräch</small>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROBLEM / LÖSUNG -->
+  <section class="section container grid-2" id="problem">
+    <div class="card">
+      <h2>Das Problem in der Branche</h2>
+      <div class="list">
+        <div class="row"><span class="dot bad">!</span><div><b>Fachkräftemangel:</b> 70 % der Studios suchen händeringend Trainer.</div></div>
+        <div class="row"><span class="dot bad">€</span><div><b>Hohe Kosten:</b> 4.000–6.000 € Recruiting pro Trainer.</div></div>
+        <div class="row"><span class="dot bad">⏳</span><div><b>Time-to-Hire:</b> Bewerber ohne Lizenz sind nicht sofort einsetzbar.</div></div>
+      </div>
+    </div>
+    <div class="card" id="loesung">
+      <h2>Unsere Lösung</h2>
+      <div class="list">
+        <div class="row"><span class="dot ok">✓</span><div><b>Digitale Lizenz:</b> E‑Learning + Prüfung + Zertifikat.</div></div>
+        <div class="row"><span class="dot ok">✓</span><div><b>Recruiting-as-a-Service:</b> Wir übernehmen Vorauswahl & Vorqualifizierung.</div></div>
+        <div class="row"><span class="dot ok">✓</span><div><b>White-Label/Co‑Branding:</b> Auf Wunsch in Ihrer Marke.</div></div>
+      </div>
+      <div class="cta">
+        <a class="btn" href="#kontakt">Unverbindlich beraten lassen</a>
+        <a class="btn secondary" href="#case">Case Study ansehen</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- PAKETE -->
+  <section class="section container" id="pakete">
+    <h2>Pakete & Staffelpreise</h2>
+    <div class="packages">
+      <div class="pkg">
+        <h3>Standard <span class="badge">Einzellizenz</span></h3>
+        <div class="list">
+          <div class="row"><span class="dot ok">✓</span><div>Zugang zu allen Modulen</div></div>
+          <div class="row"><span class="dot ok">✓</span><div>Zertifikat & Support (48h)</div></div>
+          <div class="row"><span class="dot ok">✓</span><div>Keine Mindestabnahme</div></div>
+        </div>
+      </div>
+      <div class="pkg">
+        <h3>Business <span class="badge">20–100</span></h3>
+        <div class="list">
+          <div class="row"><span class="dot ok">✓</span><div>Partner‑Dashboard</div></div>
+          <div class="row"><span class="dot ok">✓</span><div>Monats‑Reports (Nutzung/Prüfung)</div></div>
+          <div class="row"><span class="dot ok">✓</span><div>Onboarding‑Workshop optional</div></div>
+        </div>
+        <table>
+          <tr><th>Menge</th><th>Rabatt</th></tr>
+          <tr><td>20–49</td><td>10 %</td></tr>
+          <tr><td>50–99</td><td>15 %</td></tr>
+          <tr><td>100</td><td>20 %</td></tr>
+        </table>
+      </div>
+      <div class="pkg">
+        <h3>Enterprise <span class="badge">500+</span></h3>
+        <div class="list">
+          <div class="row"><span class="dot ok">✓</span><div>White‑Label / Co‑Branding</div></div>
+          <div class="row"><span class="dot ok">✓</span><div>API/SSO‑Integration HR/LMS</div></div>
+          <div class="row"><span class="dot ok">✓</span><div>Premium‑SLA & Key Account</div></div>
+          <div class="row"><span class="dot ok">✓</span><div>Option: Lizenz + Jobgarantie</div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CASE STUDY -->
+  <section class="section container" id="case">
+    <h2>Case Study (Platzhalter)</h2>
+    <div class="case">
+      <div class="card before">
+        <h3 style="margin-top:0">Vorher</h3>
+        <ul>
+          <li>Unkoordiniertes Recruiting</li>
+          <li>Hohe Kosten & lange Time‑to‑Hire</li>
+          <li>Uneinheitliche Qualität</li>
+        </ul>
+      </div>
+      <div class="card after">
+        <h3 style="margin-top:0">Nachher</h3>
+        <ul>
+          <li>Digital & skalierbar</li>
+          <li>~30 % günstiger gegenüber externem Recruiting</li>
+          <li>Zentral verwaltet, einheitliche Standards</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA + FORM -->
+  <section class="section container card" id="kontakt">
+    <h2 style="margin-top:0">Pilotprojekt starten</h2>
+    <p class="lead" style="font-size:18px;color:var(--muted)">
+      Erzählen Sie uns kurz Ihren Bedarf – wir melden uns innerhalb von 24 Stunden.
+    </p>
+    <form onsubmit="return fakeSubmit(event)">
+      <div class="grid-2">
+        <input required name="company" placeholder="Unternehmen / Studio / Verband">
+        <input required name="contact" placeholder="Ihr Name">
+      </div>
+      <div class="grid-2">
+        <input required type="email" name="email" placeholder="E-Mail">
+        <input name="phone" placeholder="Telefon (optional)">
+      </div>
+      <textarea rows="5" name="message" placeholder="Kurzbeschreibung (z. B. 50 Lizenzen in Pilotregion, Starttermin)"></textarea>
+      <div class="cta">
+        <button type="submit">Anfrage senden</button>
+        <a class="btn secondary" href="#pakete">Pakete vergleichen</a>
+      </div>
+      <small style="color:var(--muted)">Mit Absenden stimmen Sie zu, dass wir Sie zur Terminvereinbarung kontaktieren.</small>
+    </form>
+  </section>
+
+  <footer class="footer">
+    © <span id="year"></span> Ihre Akademie – B2B Fitnesstrainer-Lizenzen • <a href="#">Impressum</a> • <a href="#">Datenschutz</a>
+  </footer>
+
+  <script>
+    // Simple fake submit (replace with real endpoint or form tool)
+    function fakeSubmit(e){
+      e.preventDefault();
+      alert('Danke! Ihre Anfrage ist bei uns eingegangen. Wir melden uns innerhalb von 24h.');
+      return false;
+    }
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
